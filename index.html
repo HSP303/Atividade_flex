@@ -10,19 +10,18 @@
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 
-  <!-- Tailwind via CDN (opcional trocar por build local) -->
+
   <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Estilos customizados -->
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="min-h-screen bg-[#0a0f0d] text-zinc-200 antialiased relative">
-  <!-- Matrix canvas background -->
+
   <canvas id="matrix" class="fixed inset-0 -z-10 opacity-30"></canvas>
   <div class="scanlines" aria-hidden="true"></div>
   <div aria-hidden="true" class="fixed inset-0 -z-10 bg-[radial-gradient(circle_at_20%_20%,rgba(0,255,156,.12),transparent_30%),_radial-gradient(circle_at_80%_0%,rgba(0,230,255,.12),transparent_35%),_radial-gradient(circle_at_50%_100%,rgba(0,255,156,.07),transparent_30%)]"></div>
 
-  <!-- Navbar -->
   <header class="fixed top-0 w-full z-40 backdrop-blur supports-[backdrop-filter]:bg-black/30">
     <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
       <a href="#hero" class="font-mono text-lg tracking-wider text-white"><span class="text-[var(--neon)]">&lt;/&gt;</span> HackLab</a>
@@ -37,7 +36,7 @@
     </nav>
   </header>
 
-  <!-- Hero -->
+
   <section id="hero" class="relative pt-32 md:pt-36 pb-20">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
       <div class="reveal">
@@ -82,7 +81,6 @@ $ cat flag.txt
     </div>
   </section>
 
-  <!-- Sobre -->
   <section id="sobre" class="py-20 border-t border-white/10">
     <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-3 gap-10 items-start">
       <div class="lg:col-span-1 reveal">
@@ -110,7 +108,7 @@ $ cat flag.txt
     </div>
   </section>
 
-  <!-- Palestrantes -->
+
   <section id="palestrantes" class="py-20 border-t border-white/10">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold neon reveal">Convidados</h2>
@@ -141,7 +139,7 @@ $ cat flag.txt
     </div>
   </section>
 
-  <!-- Programa / Timeline -->
+
   <section id="programa" class="py-20 border-t border-white/10">
     <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold neon reveal">Programa</h2>
@@ -170,7 +168,7 @@ $ cat flag.txt
     </div>
   </section>
 
-  <!-- Inscrição -->
+
   <section id="inscricao" class="py-20 border-t border-white/10">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="reveal">
@@ -214,7 +212,7 @@ $ cat flag.txt
     </div>
   </section>
 
-  <!-- FAQ -->
+
   <section id="faq" class="py-20 border-t border-white/10">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold neon reveal">FAQ</h2>
@@ -241,7 +239,7 @@ $ cat flag.txt
     </div>
   </section>
 
-  <!-- Rodapé -->
+
   <footer class="py-12 border-t border-white/10">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
       <p class="text-sm text-zinc-400">© <span id="ano"></span> HackLab. Somente para fins educacionais. <span class="text-zinc-500">Use com responsabilidade.</span></p>
@@ -253,7 +251,7 @@ $ cat flag.txt
     </div>
   </footer>
 
-  <!-- Scripts -->
+
   <script defer src="script.js"></script>
 </body>
 </html>
